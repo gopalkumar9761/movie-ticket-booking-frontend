@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://movie-ticket-booking-backend-smye.onrender.com/api';
 
 export async function api(path, { method = 'GET', body } = {}) {
   const token = localStorage.getItem('token');
